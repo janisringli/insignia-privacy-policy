@@ -1,6 +1,6 @@
 # Privacy Policy for Insignia (Android)
 
-**Last updated:** November 3, 2026  
+**Last updated:** November 27, 2026  
 **App version:** 2.0.1 (see the [Google Play](https://play.google.com) listing for the build you installed)
 
 **Platform:** Insignia is distributed **only on Android** via Google Play. This policy applies to the Android app.
@@ -225,7 +225,7 @@ We may update this Privacy Policy when the Android app changes (e.g. new ad type
 
 Questions about this Privacy Policy or Insignia’s data practices:
 
-- **Email:** [janis.ringli@gmail.com](mailto:janis.ringli@gmail.com)  
+- **Email:** [app.insignia@proton.me](mailto:app.insignia@proton.me)  
 - **Google Play:** You can also send feedback via the store listing or your Play account support options.
 
 ---
