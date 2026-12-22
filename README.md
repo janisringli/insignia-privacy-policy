@@ -1,7 +1,7 @@
 # Privacy Policy for Insignia (Android)
 
-**Last updated:** November 27, 2026  
-**App version:** 2.0.1 (see the [Google Play](https://play.google.com) listing for the build you installed)
+**Last updated:** December 22, 2026  
+**App version:** 2.1.0 (see the [Google Play](https://play.google.com) listing for the build you installed)
 
 **Platform:** Insignia is distributed **only on Android** via Google Play. This policy applies to the Android app.
 
@@ -36,7 +36,7 @@ The app uses Android **SharedPreferences** (via Flutter’s `shared_preferences`
 | **Quiz difficulty** | Remember your quiz mode preference (e.g. free text). |
 | **Quiz category** | Remember the quiz category you last picked (e.g. ranks, branches). |
 | **Ad-free unlocked** | Remember whether you unlocked ad-free (purchase or rewarded ads). |
-| **Rewarded ad progress** | Count how many rewarded ads you watched toward unlocking ad-free (default target: 12). |
+| **Rewarded ad progress** | Count how many rewarded ads you watched toward unlocking ad-free (default target: 15), and how many you watched today (at most 3 per day). |
 | **Optional support ad count** | Count voluntary “support” rewarded ads after you are ad-free (used only for **Support Squad** rank display—gamification, not a real military status). |
 | **“Don’t show again” for ad-free prompt** | Remember if you dismissed the post-quiz suggestion to go ad-free in Settings. |
 | **RS countdown** (optional) | Only if you start the countdown: the start date of your basic training (RS), its length, and whether you serve as a Durchdiener; also the official start date of an RS you declined or hid. Used only to show the countdown and to schedule its reminders. |
@@ -84,7 +84,8 @@ The Android app integrates **Google Mobile Ads (AdMob)**.
 **What AdMob may process (examples)**
 
 - Device and app identifiers (including the **Android Advertising ID** where permitted)  
-- IP address, ad interaction, and technical diagnostics  
+- IP address, app and ad interaction (e.g. app launches, taps, ads viewed), and technical diagnostics, including crash logs  
+- Your **approximate location** (e.g. the city or region), which can be derived from the IP address  
 - Data used for ad delivery, measurement, and fraud prevention  
 
 The app declares the `com.google.android.gms.permission.AD_ID` permission so advertising identifiers can be used where allowed by Android and your settings.
@@ -123,6 +124,8 @@ For the **interstitial and rewarded ads**, AdMob may also let **InMobi** (InMobi
 - To take part in the auction, the InMobi SDK included in the app may receive device and app information such as the **Android Advertising ID** (where permitted), IP address, device model, operating system, language, app version, and ad interaction data (e.g. impressions and clicks), for ad delivery, measurement, and fraud prevention.  
 - In the EEA, UK, and Switzerland, InMobi only takes part if your consent choice in the privacy form allows it; you can change this in **Settings → Privacy settings**.  
 - InMobi processes this data under its own policy: [InMobi Privacy Policy](https://www.inmobi.com/privacy-policy).
+
+**Approximate location:** The app does not ask for access to your device's location. The ad networks named above can, however, estimate your approximate location (e.g. the city or region) from your IP address and use it for ad delivery, measurement, and fraud prevention.
 
 **Partners of these ad networks (resellers):** Google, Meta, Liftoff, and InMobi are the only ad companies whose software is included in the app. To fill an ad, they may pass the ad request to their own advertising partners (e.g. ad exchanges and resellers), which bid on it. These partners do not run any code in the app; they only receive the bid information the ad network shares with them (such as the Advertising ID where permitted, an approximate location derived from the IP address, and device and app details) under that network's terms and policies. In the EEA, the UK, and Switzerland, the privacy form (**Settings → Privacy settings**) lists every ad partner that may process your data and lets you decide for each one. Which partners each network works with is set out in its own privacy policy (see 3.1–3.4).
 
